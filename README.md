@@ -4,7 +4,7 @@ Tools to test an uncrewed aircraft's detect-and-avoid system against thousands o
 
 [![Preview](preview.png)](https://cakkamidi.github.io/daa-encounter-sim-mockup/)
 
-**[Open the live mockup](https://cakkamidi.github.io/daa-encounter-sim-mockup/)** · [Full case study](https://cakkamidi.github.io/projects/daa-simulation.html)
+**[Open the interactive mockup](https://cakkamidi.github.io/daa-encounter-sim-mockup/)**: drag, sort, tick and click through it · [Full case study](https://cakkamidi.github.io/projects/daa-simulation.html)
 
 ## What it shows
 - Faster-than-real-time encounter runs
